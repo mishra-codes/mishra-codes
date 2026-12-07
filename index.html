@@ -4,17 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ayush Mishra — Backend & AI Engineer</title>
-<!-- Favicons -->
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96x96.png">
-
-<!-- Apple Devices -->
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-
-<!-- Android / PWA -->
-<link rel="manifest" href="assets/site.webmanifest">
-
 <!-- Theme Color -->
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -664,6 +653,24 @@
     .nav-links { gap: 1.25rem; }
     section { padding: 3.5rem 1.25rem; }
     .hero { padding: 100px 1.25rem 3rem; }
+    /* Phone tap targets: keep small links comfortably tappable */
+    .nav-links a { display: inline-block; padding: 10px 2px; }
+    .nav-logo { padding: 10px 0; }
+    .proj-link { min-height: 36px; padding: 8px 12px; }
+    .hero-socials a { display: inline-block; padding: 8px 4px; }
+  }
+
+  @media (max-width: 480px) {
+    nav { padding: 0 0.4rem; }
+    .nav-logo { font-size: 0.85rem; white-space: nowrap; flex-shrink: 0; }
+    .nav-links { gap: 0.35rem; font-size: 0.65rem; }
+    .nav-links a { white-space: nowrap; padding: 10px 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .fade-up { transition: none; }
+    .t-cursor { animation: none; }
   }
 </style>
 </head>
@@ -676,7 +683,7 @@
   <li><a href="#projects">Projects</a></li>
   <li><a href="#experience">Experience</a></li>
   <li>
-    <a href="assets/Ayush Resume.pdf" 
+    <a href="assets/Ayush%20Resume.pdf"
        target="_blank"
        rel="noopener noreferrer">
       Resume
@@ -690,7 +697,7 @@
  <div class="hero">
   <div class="hero-text">
 <div class="hero-eyebrow">
-  Open to Backend & AI/ML Internships
+  Open to Backend &amp; AI/ML Internships
 </div>
 
 <h1>
@@ -710,7 +717,7 @@
     View Projects →
   </a>
 
-  <a href="assets/Ayush Resume.pdf"
+  <a href="assets/Ayush%20Resume.pdf"
      target="_blank"
      class="btn-outline">
      Download Resume
@@ -735,15 +742,6 @@
     </div> <!-- hero-text -->
 
     <div class="hero-graphic">
-
-  <!-- Profile Photo -->
-  <img
-    src="assets/image4.jpeg"
-    alt="Profile photo of Ayush Mishra"
-    class="profile-photo"
-    loading="lazy"
-
-  >
 
   <!-- Terminal Card -->
   <div class="terminal">
@@ -815,8 +813,6 @@
     </div>
   </div>
 
-</div>
-
     <div class="stats-row">
       <div class="stat-card">
         <span class="stat-num">6+</span>
@@ -842,7 +838,7 @@
         <p class="section-label">About</p>
         <h2 class="section-title">Building backends<br>that think</h2>
         <p>
-          I'm a second-year BSc IT student at KES Shroff College, Mumbai, focused on backend Python engineering and applied AI. I build production-ready systems — from RAG pipelines to REST APIs — and deploy them on real cloud infrastructure.
+          I'm a third-year BSc IT student at KES Shroff College, Mumbai, focused on backend Python engineering and applied AI. I build production-ready systems — from RAG pipelines to REST APIs — and deploy them on real cloud infrastructure.
         </p>
         <p>
           My interest started with AI agents that search the internet in real time. Since then I've shipped projects using LangChain, Groq, ChromaDB, and AWS — and I'm always building toward my long-term goal of graduate research in AI/ML.
@@ -882,7 +878,7 @@
           </div>
         </div>
         <div>
-          <p class="skill-group-label">Cloud & DevOps</p>
+          <p class="skill-group-label">Cloud &amp; DevOps</p>
           <div class="skill-tags">
             <span class="tag">AWS EC2</span>
             <span class="tag">AWS RDS</span>
@@ -911,13 +907,13 @@
           <div class="project-header">
             <div class="project-icon">📄</div>
             <div class="project-links">
-              <a href="https://doctalk-suzf.onrender.com" 
-                 target="_blank" 
+              <a href="https://doctalk-suzf.onrender.com"
+                 target="_blank"
                  class="proj-link"
                  rel="noopener noreferrer">
                  Live ↗
                 </a>
-              <a href="https://github.com/mishra-codes/DocTalk" 
+              <a href="https://github.com/mishra-codes/Doctalk"
               target="_blank"
               class="proj-link"
               rel="noopener noreferrer">
@@ -929,7 +925,7 @@
         </div>
         <div>
           <p class="project-desc">
-            RAG-based PDF Q&A application. Upload any PDF and ask questions — DocTalk chunks, embeds, retrieves, and answers using a full vector search pipeline powered by Cohere embeddings and Groq's Llama 3.3 70B. Deployed on Render with ChromaDB Cloud for persistent vector storage.
+            RAG-based PDF Q&amp;A application. Upload any PDF and ask questions — DocTalk chunks, embeds, retrieves, and answers using a full vector search pipeline powered by Cohere embeddings and Groq's gpt-oss-120b. Deployed on Render with ChromaDB Cloud for persistent vector storage.
           </p>
           <div class="project-stack">
             <span class="stack-tag">FastAPI</span>
@@ -942,29 +938,35 @@
         </div>
       </div>
 
-      <!-- Apex API -->
+      <!-- AiroEase -->
       <div class="project-card fade-up delay-2">
         <div class="project-header">
-          <div class="project-icon">⚡</div>
+          <div class="project-icon">🛂</div>
           <div class="project-links">
-            <a href="https://github.com/mishra-codes/ApexAPI" 
-               target="_blank" 
+            <a href="https://airoease.live/"
+               target="_blank"
+               class="proj-link"
+               rel="noopener noreferrer">
+               Live ↗
+              </a>
+            <a href="https://github.com/mishra-codes/AiroEase"
+               target="_blank"
                class="proj-link"
                rel="noopener noreferrer">
                GitHub
               </a>
           </div>
         </div>
-        <p class="project-name">Apex API</p>
+        <p class="project-name">AiroEase</p>
         <p class="project-desc">
-          LLM token usage tracker SaaS with encrypted API key proxy, React dashboard, and Chrome extension (Manifest V3). Tracks usage across providers with team-based pricing tiers.
+          AI-assisted passport screening built for Smart India Hackathon 2026. PaddleOCR and MRZ validation plus a Random Forest tampering model feed an explainable risk engine — CLEAR, REVIEW, or HIGH-RISK — for officer review.
         </p>
         <div class="project-stack">
           <span class="stack-tag">FastAPI</span>
-          <span class="stack-tag">PostgreSQL</span>
+          <span class="stack-tag">PaddleOCR</span>
+          <span class="stack-tag">scikit-learn</span>
           <span class="stack-tag">React</span>
-          <span class="stack-tag">Chrome Ext</span>
-          <span class="stack-tag">JWT Auth</span>
+          <span class="stack-tag">Render</span>
         </div>
       </div>
 
@@ -973,8 +975,8 @@
         <div class="project-header">
           <div class="project-icon">🏗️</div>
           <div class="project-links">
-            <a href="https://github.com/mishra-codes/ClgSaathi"
-               target="_blank" 
+            <a href="https://github.com/mishra-codes/collegesaathi"
+               target="_blank"
                class="proj-link"
                rel="noopener noreferrer">
                GitHub
@@ -999,8 +1001,8 @@
         <div class="project-header">
           <div class="project-icon">📈</div>
           <div class="project-links">
-            <a href="https://github.com/mishra-codes/stock-returns-classifier" 
-               target="_blank" 
+            <a href="https://github.com/mishra-codes/stock_predictions"
+               target="_blank"
                class="proj-link"
                rel="noopener noreferrer">
                GitHub
@@ -1025,7 +1027,13 @@
         <div class="project-header">
           <div class="project-icon">🤖</div>
           <div class="project-links">
-            <a href="https://github.com/mishra-codes"
+            <a href="https://ai-agent-3job.onrender.com"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="proj-link">
+              Live ↗
+            </a>
+            <a href="https://github.com/mishra-codes/AI-Agent"
                target="_blank"
                rel="noopener noreferrer"
                class="proj-link">
@@ -1081,7 +1089,7 @@
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-inner">
-    <p class="section-label fade-up">Experience & Education</p>
+    <p class="section-label fade-up">Experience &amp; Education</p>
     <h2 class="section-title fade-up delay-1">Background</h2>
 
     <div class="exp-list">
@@ -1106,7 +1114,7 @@
       <div class="exp-item fade-up delay-3">
         <div class="exp-period">2025</div>
         <div>
-          <p class="exp-role">Kaggle — Intro & Intermediate ML</p>
+          <p class="exp-role">Kaggle — Intro &amp; Intermediate ML</p>
           <p class="exp-org">Kaggle Certifications</p>
           <p class="exp-desc">Completed Intro to Machine Learning and Intermediate ML courses. Applied learnings directly to the stock returns classification project.</p>
         </div>
@@ -1134,19 +1142,19 @@
          rel="noopener noreferrer">
         ✉ dev.ayushmishra@gmail.com
       </a>
-      <a href="https://linkedin.com/in/mishra-codes" 
-         target="_blank" 
+      <a href="https://linkedin.com/in/mishra-codes"
+         target="_blank"
          class="contact-btn contact-btn-ghost"
          rel="noopener noreferrer">
         LinkedIn ↗
       </a>
       <a href="https://github.com/mishra-codes"
-         target="_blank" 
+         target="_blank"
          class="contact-btn contact-btn-ghost"
          rel="noopener noreferrer">
         GitHub ↗
       </a>
-      <a href="assets/Ayush Resume.pdf"
+      <a href="assets/Ayush%20Resume.pdf"
          target="_blank"
          class="contact-btn contact-btn-light"
          rel="noopener noreferrer">
@@ -1157,7 +1165,7 @@
 </section>
 
 <footer>
-  <span class="footer-copy">© 2025 Ayush Mishra · mishracodes.dev</span>
+  <span class="footer-copy">© 2026 Ayush Mishra · mishracodes.dev</span>
   <span class="footer-loc">Mumbai, India 🇮🇳</span>
 </footer>
 
